@@ -35,6 +35,10 @@ export default defineConfig({
 
 	output: "server",
 
+	adapter: node({   // 2. 配置适配器
+    mode: 'standalone',
+  }),
+
 	integrations: [
 		keystatic(),
 		tailwind({
