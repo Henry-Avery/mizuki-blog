@@ -33,7 +33,7 @@ export default defineConfig({
 	base: "/",
 	trailingSlash: "always",
 
-	output: "hybrid",
+	output: "server",
 
 	integrations: [
 		keystatic(),
